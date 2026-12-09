@@ -1,0 +1,48 @@
+Prompt 1 – Initial Code Generation
+
+I want to create a simple Python project
+called Grade Calculator.
+
+The program should read student names and
+their grades from a CSV file, calculate
+the final grade for each student, and
+display the results in the terminal.
+
+Please create the Python code needed for
+this project.
+
+Keep the implementation simple and easy
+to understand for a beginner.
+
+
+Prompt 2 – Code Improvement
+
+Please review and improve the existing
+grade_calculator.py code based on these
+requirements:
+
+1. Accept decimal scores such as 85.5.
+2. Reject records with empty student names.
+3. Display a clear message when a score is missing.
+4. Skip completely empty CSV rows.
+5. Display a message if the CSV contains
+   no student records.
+6. Display a summary showing:
+   - Total student records
+   - Valid students
+   - Invalid students
+
+Keep the existing grading system:
+90-100: A
+80-89: B
+70-79: C
+60-69: D
+Below 60: F
+
+Scores must be between 0 and 100.
+
+Keep the code simple and readable.
+Use Python's built-in csv module.
+Do not add unnecessary libraries.
+
+Please explain the changes you make.
